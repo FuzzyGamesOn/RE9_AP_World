@@ -1,18 +1,18 @@
 [
-    {
-        "id": 1,
-        "name": "Wrenwood"
-    },
-    {
-        "id": 2,
-        "name": "Care Center"
-    },
-    {
-        "id": 3,
-        "name": "Racoon City"
-    },
-    {
-        "id": 4,
-        "name": "ARK"
-    }
+  {
+    "id": 1,
+    "name": "Wrenwood"
+  },
+  {
+    "id": 2,
+    "name": "Care Center"
+  },
+  {
+    "id": 3,
+    "name": "Raccoon City"
+  },
+  {
+    "id": 4,
+    "name": "ARK"
+  }
 ]
