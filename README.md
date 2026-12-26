@@ -16,8 +16,8 @@ This apworld defines the items and locations (and supporting parts) needed to ge
 ## Credits
 
 This apworld greatly benefitted from and uses the item/location/region data compiled by the following people:
-- @CrimsonFlame32, whose initial RE9 apworld defined a lot of the data
-- @awillsandwich, whose revisions to Crimson's world fixed some omissions
+- [CrimsonFlame32](https://github.com/CrimsonFlame32), whose [initial RE9 apworld](https://github.com/CrimsonFlame32/Resident-Evil-Requiem-AP) defined a lot of the data
+- [awillsandwich](https://github.com/awillsandwich), whose [revisions to Crimson's world](https://github.com/awillsandwich/Resident-Evil-Requiem-AP) fixed some omissions
 - ... and probably more people in the game thread.
 
 (If you're one of these people, submit a PR to credit yourself or someone else here!)
