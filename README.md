@@ -1,10 +1,13 @@
 # RE9 (Resident Evil Requiem) APWorld
 
-## NOT PLAYABLE
+### NOT PLAYABLE
 
 **There is no functional client to play this with.** The apworld can successfully generate, though.
 
+
 ---
+---
+
 
 ## What Is This APWorld?
 
