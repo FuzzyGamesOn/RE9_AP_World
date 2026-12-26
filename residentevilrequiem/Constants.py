@@ -32,6 +32,7 @@ CONSTANTS: dict[str, Any] = {
 
 # Defaults to False. Set this to True while building/testing your apworld to:
 #  - Generate a Region UML document (viewable with PlantUML) in your AP install folder, for troubleshooting broken region connections
+#  - Run a variety of validation functions to check your JSON data for incorrectly-defined data
 #
 DEBUG: Final[bool] =                False
 

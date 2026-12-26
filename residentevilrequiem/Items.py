@@ -45,7 +45,8 @@ def create_items(world: World, character: str = DEFAULTS["character"], scenario:
     set_early_items(world)
     set_local_items(world, pool)
  
-    # if DEBUG is set, start the player with every progresson item;
+    # if DEBUG_PROGRESSION is set, start the player with every progresson item;
+    #    this can help with detecting logic issues, as the player should be able to reach all locations once they have all prog items
     if DEBUG_PROGRESSION:
         progression_item_names = [i["name"] for k, i in ITEM_NAME_TO_ITEM.items() if i.get("progression", False)]
 
@@ -79,15 +80,13 @@ def precollect_bonus_start_items(world: World) -> None:
     if not world.options.bonus_start:
         return
 
-    count_spray     = 3
+    count_meds      = 3
     count_ammo      = 4
     count_grenades  = 3
-    count_bangs     = 3
 
-    for x in range(count_spray): world.multiworld.push_precollected(world.create_item('First Aid Spray'))
-    for x in range(count_ammo): world.multiworld.push_precollected(world.create_item('Handgun Ammo'))
+    for x in range(count_meds):     world.multiworld.push_precollected(world.create_item('Med Injector'))
+    for x in range(count_ammo):     world.multiworld.push_precollected(world.create_item('Handgun Ammo'))
     for x in range(count_grenades): world.multiworld.push_precollected(world.create_item('Hand Grenade'))
-    for x in range(count_bangs): world.multiworld.push_precollected(world.create_item('Flash Grenade'))
 
 def add_extra_items_to_pool(world: World, item_pool: list[Item]) -> list[Item]:
     # if the number of unfilled locations exceeds the count of the pool, fill the remainder of the pool with filler
@@ -107,10 +106,13 @@ def remove_excess_items_from_pool(world: World, item_pool: list[Item]) -> list[I
         eligible_items = [i for i in item_pool if i.classification == ItemClassification.filler]
 
         if len(eligible_items) == 0:
-            eligible_items = [i for i in item_pool if i.name in ["Wooden Boards", "Blue Herb", "Gunpowder"]]
+            eligible_items = [i for i in item_pool if i.name in ["Hourglass", "Severed Hand", "Stabilizer", "Steroids"]]
 
         if len(eligible_items) == 0:
-            eligible_items = [i for i in item_pool if i.name in ["Handgun Ammo"]]
+            eligible_items = [i for i in item_pool if i.name in ["Gunpowder", "Stabilizer", "Steroids"]]
+
+        if len(eligible_items) == 0:
+            eligible_items = [i for i in item_pool if i.name in ["Handgun Ammo", "Empty Bottle"]]
 
         if len(eligible_items) == 0: break # no items to remove to match, give up
 
@@ -123,8 +125,11 @@ def remove_excess_items_from_pool(world: World, item_pool: list[Item]) -> list[I
 # Functions for setting early and local items
 ###
 
+# Make any items that result in a really quick BK either early or local items, so the BK time is reduced
 def set_early_items(world: World) -> None:
-    # Make any items that result in a really quick BK either early or local items, so the BK time is reduced
+    # format for early_items:
+    #   - early_items["item name"] = numeric amount
+    #
     early_items = {}       
 
     for item_name, item_qty in early_items.items():
@@ -132,7 +137,10 @@ def set_early_items(world: World) -> None:
             world.multiworld.early_items[world.player][item_name] = item_qty
 
 def set_local_items(world: World, item_pool: list[Item]) -> None:
-    local_items = {}       
+    # format for local_items:
+    #   - local_items["item name"] = numeric amount
+    #
+    local_items = {}
     local_items["Fuse - Main Hall"] = len([i for i in item_pool if i.name == "Fuse - Main Hall"])
 
     for item_name, item_qty in local_items.items():

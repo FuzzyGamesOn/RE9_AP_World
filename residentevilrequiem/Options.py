@@ -30,7 +30,7 @@ def get_unlocked_typewriters_comma_separated(world: World) -> str:
     return ",".join(world.options.unlocked_typewriters.value)
 
 
-# function to take UT's gen passthrough option data (from the slot's slot data) and set all the world options from that
+# function to take UT's (Universal Tracker's) gen passthrough option data (from the slot's slot data) and set all the world options from that
 def set_options_from_ut(world: World) -> None:
     # check for option values that UT passed via storing from slot data, and set our options to match if present
     for option_name, slot_data_value in getattr(world.multiworld, 're_gen_passthrough', {}).get(world.game, {}).items():
