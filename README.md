@@ -11,7 +11,7 @@
 
 ## What Is This APWorld?
 
-This apworld defines the items and locations (and supporting parts) needed to generate a multiworld randomizer using Archipelago (AP).
+This apworld defines the items and locations (and supporting parts) needed to generate a multiworld randomizer for Resident Evil Requiem using Archipelago (AP).
 
 ## Credits
 
