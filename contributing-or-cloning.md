@@ -53,6 +53,8 @@ This file better abstracts away the basics of getting a cloned apworld up and ru
 
 Each of the constants defined in this file are commented to explain the purpose of that setting.
 
+There are also "debug" flags that can be set in this file, which allow contributors or world creators to automatically track down issues with the JSON data.
+
 ### Data.py
 
 This file holds all of the JSON processing functions. These functions are used in every organized entity file (Items, Locations, etc.) to provide that JSON data to them.
