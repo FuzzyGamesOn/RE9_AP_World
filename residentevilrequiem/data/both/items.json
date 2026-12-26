@@ -168,104 +168,103 @@
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Cedarbrook Apartments Key",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Repair Kit",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Distributor",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Valve Handwheel",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Relay",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Broken Signal Receiver",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "BSAA Container Key",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Battery",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Rusty Crank",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Override Key (Dump Control Room)",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Magnetic Key",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Animus Orb",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Noblesse Orb",
     "code": "",
     "count": 1,
     "progression": 1
   },
   {
-    "type": "Key", 
+    "type": "Key",
     "name": "Override Key (Bioweapon Repository 11)",
     "code": "",
     "count": 1,
     "progression": 1
   },
-
   {
     "type": "Gating",
     "name": "Lighter",
@@ -344,13 +343,12 @@
     "progression": 1
   },
   {
-    "type": "Gating", 
+    "type": "Gating",
     "name": "Locker Key",
     "code": "",
     "count": 1,
     "progression": 1
   },
-  
   {
     "type": "Recovery",
     "name": "Green Herb",
@@ -379,7 +377,6 @@
     "count": 1,
     "progression": 0
   },
-
   {
     "type": "Crafting",
     "name": "Blood Collector",
@@ -450,7 +447,6 @@
     "count": 1,
     "progression": 0
   },
-
   {
     "type": "Weapon",
     "name": "Requiem",
@@ -567,7 +563,7 @@
     "code": "",
     "count": 1,
     "progression": 0,
-    "ammo":"12.7x55mm Ammo"
+    "ammo": "12.7x55mm Ammo"
   },
   {
     "type": "Weapon",
@@ -583,9 +579,8 @@
     "code": "",
     "count": 1,
     "progression": 0,
-    "ammo":"Shotgun Shells"
+    "ammo": "Shotgun Shells"
   },
-
   {
     "type": "Subweapon",
     "name": "Hemolytic Injector",
@@ -656,7 +651,6 @@
     "count": 1,
     "progression": 0
   },
-
   {
     "type": "Ammo",
     "name": "Handgun Ammo",
@@ -684,15 +678,14 @@
     "code": "it40_03_000",
     "count": 1,
     "progression": 0
- },
- {
+  },
+  {
     "type": "Ammo",
     "name": "Rifle Ammo",
     "code": "it40_05_000",
     "count": 1,
     "progression": 0
   },
-
   {
     "type": "Armor",
     "name": "Body Armor LV I",
@@ -714,7 +707,6 @@
     "count": 1,
     "progression": 0
   },
-
   {
     "type": "Upgrade",
     "name": "Hip Pouch",
@@ -750,7 +742,6 @@
     "count": 1,
     "progression": 0
   },
-
   {
     "type": "Filler",
     "name": "Severed Hand",
@@ -765,7 +756,6 @@
     "count": 1,
     "progression": 0
   },
-
   {
     "id": null,
     "name": "Victory",
