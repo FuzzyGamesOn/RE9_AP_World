@@ -24,7 +24,7 @@ CONSTANTS: dict[str, Any] = {
     # the version number that is:
     #  1. displayed in the spoiler log for the world
     #  2. used in version matching the apworld to the client, and warning in the client if they don't match
-    "apworld_version":              "0.0.1",
+    "apworld_version":              "0.1.0",
 
     # set this to the name of the options dataclass you defined at the bottom of your Options.py file
     "options_class":                RE9Options
