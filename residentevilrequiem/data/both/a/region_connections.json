@@ -1,0 +1,826 @@
+[
+    { 
+        "from": "Menu",
+        "to": "G Wrenwood",
+        "condition": {}
+    },
+    { 
+        "from": "G Wrenwood",
+        "to": "L Wrenwood",
+        "condition": {
+		"items": ["Room 201 Key", "Wirecutters", "Fire Escape Key"]
+        }
+    },
+    { 
+        "from": "L Wrenwood",
+        "to": "G CCC Intro",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC Intro",
+        "to": "G CCC Intro Room 201",
+        "condition": {
+	        "items": ["Cherub Key"]
+	    }
+    },
+    { 
+        "from": "G CCC Intro Room 201",
+        "to": "G CCC Intro Nurses Station",
+        "condition": {
+		    "items":["Lighter"]
+	    }
+    },
+    { 
+        "from": "G CCC Intro Nurses Station",
+        "to": "L CCC Intro Rehabilitation Ward",
+        "condition": {
+		    "items":["Fuse"]
+	    }
+    },
+    { 
+        "from": "L CCC Intro Rehabilitation Ward",
+        "to": "G CCC Central Hall",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC Central Hall",
+        "to": "G CCC Guard Office",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC Guard Office",
+        "to": "G CCC Medication Room",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC Central Hall",
+        "to": "G CCC WW Kitchen",
+        "condition": {
+		    "items":["West Wing Key Card"]
+	    }
+    },
+    { 
+        "from": "G CCC WW Kitchen",
+        "to": "G CCC WW Parlor",
+        "condition": {
+		    "items":["Red Jewel"]
+	    }
+    },
+    { 
+        "from": "G CCC WW Kitchen",
+        "to": "G CCC WW Pantry",
+        "condition": {
+		    "items":["Pantry Key"]
+	    }
+    },
+    { 
+        "from": "G CCC WW Kitchen",
+        "to": "G CCC WW Kitchen Hallway",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Kitchen Hallway",
+        "to": "G CCC WW Restroom",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Kitchen Hallway",
+        "to": "G CCC WW Dining Room",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Dining Room",
+        "to": "G CCC WW Dining Room Hallway",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Dining Room Hallway",
+        "to": "G CCC WW Filing Room",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Filing Room",
+        "to": "G CCC WW Filing Room Closet",
+        "condition": {
+		"items": ["ID Wristband Level 1"]
+	}
+    },
+    { 
+        "from": "G CCC WW Dining Room Hallway",
+        "to": "G CCC WW 3F",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Dining Room Hallway",
+        "to": "G CCC WW Bar & Lounge",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Bar & Lounge",
+        "to": "G CCC WW Gallery",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Gallery",
+        "to": "G CCC WW Chairman's Office",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Kitchen",
+        "to": "G CCC WW Custodian's Office Hallway",
+        "condition": {
+		"items":["ID Wristband Level 1"]
+	}
+    },
+    { 
+        "from": "G CCC WW Custodian's Office Hallway",
+        "to": "G CCC WW Custodian's Office",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Custodian's Office",
+        "to": "G CCC WW Garage",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Custodian's Office",
+        "to": "G CCC WW Office",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Office",
+        "to": "G CCC WW Records Room",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC WW Office",
+        "to": "G CCC WW Kitchenette",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC Central Hall",
+        "to": "G CCC EW Lobby",
+        "condition": {
+		"items":["East Wing Key Card"]
+	}
+    },
+    { 
+        "from": "G CCC EW Lobby",
+        "to": "G CCC EW Examination Room",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC EW Examination Room",
+        "to": "G CCC EW Blood Lab",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC EW Blood Lab",
+        "to": "G CCC EW Blood Lab Closet",
+        "condition": {
+		"items":["ID Wristband Level 1"]
+	}
+    },
+    { 
+        "from": "G CCC EW 1F Hallway",
+        "to": "G CCC EW Isolation Ward",
+        "condition": {
+		"items":["ID Wristband Level 2"]
+	}
+    },
+    { 
+        "from": "G CCC EW Isolation Ward",
+        "to": "G CCC EW Security Manager's Office",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC EW Blood Lab",
+        "to": "G CCC EW 1F Hallway",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC EW 1F Hallway",
+        "to": "G CCC EW Waiting Room",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC EW Waiting Room",
+        "to": "G CCC EW Waiting Room Closet",
+        "condition": {
+		"items":["ID Wristband Level 1"]
+	}
+    },
+    { 
+        "from": "G CCC EW 1F Hallway",
+        "to": "G CCC EW 2F Hallway",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC EW 2F Hallway",
+        "to": "G CCC EW Lead Researcher's Office",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC EW 2F Hallway",
+        "to": "G CCC EW Conference Room",
+        "condition": {}
+    },
+    { 
+        "from": "G CCC EW Security Manager's Office",
+        "to": "G CCC EW Isolation Ward Emily Defense",
+        "condition": {
+		"items":["ID Wristband Level 3"]
+	}
+    },
+    { 
+        "from": "G CCC EW Isolation Ward Emily Defense",
+        "to": "L CCC WW Attic",
+        "condition": {}
+    },
+	{ 
+        "from": "L CCC WW Attic",
+        "to": "L CCC West Wing",
+        "condition": {}
+    },
+	{ 
+        "from": "L CCC West Wing",
+        "to": "L CCC East Wing",
+        "condition": {}
+    },
+	{ 
+        "from": "L CCC West Wing",
+        "to": "L CCC WW Lounge",
+        "condition": {}
+    },
+	{ 
+        "from": "L CCC WW Lounge",
+        "to": "L CCC WW Meeting Room",
+        "condition": {}
+    },
+	{ 
+        "from": "L CCC WW Meeting Room",
+        "to": "L CCC WW Director's Office",
+        "condition": {}
+    },
+	{ 
+        "from": "L CCC WW Director's Office",
+        "to": "G CCC Basement",
+        "condition": {}
+    },
+	{ 
+        "from": "G CCC Basement",
+        "to": "G CCC Basement Security Room",
+        "condition": {}
+    },
+	{ 
+        "from": "G CCC Basement Security Room",
+        "to": "G CCC Basement Furnace",
+        "condition": {}
+    },
+	{ 
+        "from": "G CCC Basement Furnace",
+        "to": "G CCC Basement Holding Cells",
+        "condition": {}
+    },
+	{ 
+        "from": "G CCC Basement Holding Cells",
+        "to": "G CCC Basement Workshop",
+        "condition": {
+		    "items":["Joint Plug"]
+	    }
+    },
+    { 
+        "from": "G CCC Basement Workshop",
+        "to": "G CCC Basement Construction Storage"
+    },
+    {
+        "from": "G CCC Basement Construction Storage",
+        "to": "G CCC Basement Service Passage"
+    },
+	{ 
+        "from": "G CCC Basement Holding Cells",
+        "to": "G CCC Basement Boiler Room",
+        "condition": {
+		"items":["Joint Plug"]
+	}
+    },
+    {
+        "from": "G CCC Basement Boiler Room",
+        "to": "G CCC Basement Processing"
+    },
+	{ 
+        "from": "G CCC Basement Holding Cells",
+        "to": "G CCC Basement Bunkroom",
+        "condition": {
+		"items":["Joint Plug"]
+	}
+    },
+	{ 
+        "from": "G CCC Basement Holding Cells",
+        "to": "G CCC Basement Collection Pool",
+        "condition": {
+		"items":["Joint Plug", "Joint Plug"]
+	}
+    },
+    { 
+        "from": "G CCC Basement Holding Cells",
+        "to": "G CCC Basement Furnace Hallway"
+    },
+	{ 
+        "from": "G CCC Basement Furnace Hallway",
+        "to": "G CCC Basement Inspection",
+        "condition": {
+		"items":["Joint Plug", "Forklift Key"]
+	}
+    },
+    {
+        "from": "G CCC Basement Holding Cells",
+        "to": "G CCC Rehabilitation Ward"
+    },
+    {
+        "from": "G CCC Rehabilitation Ward",
+        "to": "G CCC Courtyard"
+    },
+    {
+        "from": "G CCC Courtyard",
+        "to": "G CCC Courtyard VIP Suite"
+    },
+    {
+        "from": "G CCC Courtyard VIP Suite",
+        "to": "G CCC Courtyard Collection & Testing"
+    },
+    {
+        "from": "G CCC Courtyard Collection & Testing",
+        "to": "G CCC Courtyard Private Lab"
+    },
+    {
+        "from": "G CCC Courtyard Private Lab",
+        "to": "G CCC Courtyard Helipad"
+    },
+    {
+        "from": "G CCC Courtyard Helipad",
+        "to": "L CCC Courtyard Roof"
+    },
+    {
+        "from": "L CCC Courtyard Roof",
+        "to": "L CCC Courtyard Cemetery"
+    },
+    {
+        "from": "L CCC Courtyard Cemetery",
+        "to": "L CCC Courtyard Chapel"
+    },
+    {
+        "from": "L CCC Courtyard Chapel",
+        "to": "G WTP Storage Bay"
+    },    
+    {
+        "from": "G WTP Storage Bay",
+        "to": "G WTP Marie Boss Arena"
+    },
+    {
+        "from": "G WTP Marie Boss Arena",
+        "to": "L ERC Outside Applegate Hotel"
+    },
+    { 
+        "from": "L ERC Outside Applegate Hotel",
+        "to": "L ERC Cafe Oasis",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Outside Applegate Hotel",
+        "to": "L ERC BSAA Container 04",
+        "condition": {
+		"items":["BSAA Container Key"]
+	}
+    },
+    { 
+        "from": "L ERC Outside Applegate Hotel",
+        "to": "L ERC Applegate Hotel",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Applegate Hotel",
+        "to": "L ERC Spider Chase",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Applegate Hotel",
+        "to": "L ERC Spider Boss Arena",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Spider Boss Arena",
+        "to": "L ERC West Ridgewood Station",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC West Ridgewood Station",
+        "to": "L ERC East Ridgewood Station",
+        "condition": {
+		"items":["Gas Can", "Gas Can with Fuel"]
+	}
+    },
+    { 
+        "from": "L ERC West Ridgewood Station",
+        "to": "L ERC Outside Bomb Gate",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Outside Bomb Gate",
+        "to": "L ERC Central Camp",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Outside Bomb Gate",
+        "to": "L ERC Grimstone Building Basement",
+        "condition": {
+		"items":["Gas Can", "Gas Can with Fuel"]
+	}
+    },
+    { 
+        "from": "L ERC Outside Bomb Gate",
+        "to": "L ERC Construction Site",
+        "condition": {
+		"items":["Gas Can", "Gas Can with Fuel"]
+	}
+    },
+    { 
+        "from": "L ERC Central Camp",
+        "to": "L Supply Box",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Central Camp",
+        "to": "L ERC BSAA Container 02",
+        "condition": {
+		"items":["BSAA Container Key"]
+	}
+    },
+    { 
+        "from": "L ERC Central Camp",
+        "to": "L ERC Alley East of Central Camp",
+        "condition": {
+		"items":["Cedarbrook Apartments Key"]
+	}
+    },
+    { 
+        "from": "L ERC Central Camp",
+        "to": "L ERC Logistics Warehouse 1F",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Logistics Warehouse 1F",
+        "to": "L ERC Logistics Warehouse 2F",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Logistics Warehouse 2F",
+        "to": "L ERC Logistics Warehouse Roof",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Logistics Warehouse 2F",
+        "to": "L ERC Willis Tower",
+        "condition": {
+		"items":["Gas Can", "Gas Can with Fuel"]
+	}
+    },
+    { 
+        "from": "L ERC Logistics Warehouse Roof",
+        "to": "L ERC Logistics Warehouse 2F",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Logistics Warehouse Roof",
+        "to": "L ERC Central Camp",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Alley East of Central Camp",
+        "to": "L ERC Underground Parking Garage",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Underground Parking Garage",
+        "to": "L ERC Sewage Facility",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Underground Parking Garage",
+        "to": "L ERC Outside Cedarbrook Apartments",
+        "condition": {
+		"items":["Battery", "Battery"]
+	}
+    },
+    { 
+        "from": "L ERC Sewage Facility",
+        "to": "L ERC Outside Cedarbrook Apartments",
+        "condition": {
+		"items":["Rusty Crank"]
+	}
+    },
+    { 
+        "from": "L ERC Outside Cedarbrook Apartments",
+        "to": "L ERC BSAA Container 01",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Outside Cedarbrook Apartments",
+        "to": "L ERC BSAA Container 03",
+        "condition": {
+		"items":["BSAA Container Key"]
+	}
+    },
+    { 
+        "from": "L ERC Outside Cedarbrook Apartments",
+        "to": "L ERC Gas Station",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Outside Cedarbrook Apartments",
+        "to": "L ERC Construction Site",
+        "condition": {
+		"items":["Gas Can", "Gas Can with Fuel"]
+	}
+    },
+    { 
+        "from": "L ERC Gas Station",
+        "to": "L ERC Outside Cedarbrook Apartments",
+        "condition": {
+		"items":["Gas Can", "Gas Can with Fuel"]
+	}
+    },
+    { 
+        "from": "L ERC Construction Site",
+        "to": "L ERC East Ridgewood Station",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC East Ridgewood Station",
+        "to": "L ERC Outside Applegate Hotel",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC East Ridgewood Station",
+        "to": "L ERC Outside Bomb Gate",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC East Ridgewood Station",
+        "to": "L ERC West Ridgewood Station",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Outside Cedarbrook Apartments",
+        "to": "L ERC Cedarbrook Apartments 1F",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Cedarbrook Apartments 1F",
+        "to": "L ERC Cedarbrook Apartments Roof",
+        "condition": {
+		"items":["Rusty Crank"]
+	}
+    },
+    { 
+        "from": "L ERC Cedarbrook Apartments Roof",
+        "to": "L ERC Cedarbrook Apartments 1F",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Willis Tower",
+        "to": "L ERC Willis Tower Collapsed Building",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Willis Tower Collapsed Building",
+        "to": "L ERC Willis Tower Glass Floor",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Willis Tower Glass Floor",
+        "to": "L ERC Grimstone Building Rooftop Starting Area",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Grimstone Building Rooftop Starting Area",
+        "to": "L ERC Grimstone Building Rooftop West Building",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Grimstone Building Rooftop West Building",
+        "to": "L ERC Grimstone Building Rooftop South East Building",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Grimstone Building Rooftop South East Building",
+        "to": "L ERC Grimstone Building Basement",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Grimstone Building Basement",
+        "to": "L ERC Outside Bomb Gate",
+        "condition": {}
+    },
+    { 
+        "from": "L ERC Outside Bomb Gate",
+        "to": "L RCC RPD",
+        "condition": {
+		"items":["Distributor", "Broken Signal Receiver", "Repair Kit", "Relay"]
+	}
+    },
+    { 
+        "from": "L RCC RPD",
+        "to": "L RCC Outside RPD",
+        "condition": {
+		"items":["Mechanic Jack"]
+	}
+    },
+    { 
+        "from": "L RCC Outside RPD",
+        "to": "L RCC RPD Basement",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC Outside RPD",
+        "to": "L RCC RPD Gun Shop Kendo",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC RPD Gun Shop Kendo",
+        "to": "L RCC Before Tyrant Boss",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC Before Tyrant Boss",
+        "to": "L RCC Tyrant Boss Arena",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC Tyrant Boss Arena",
+        "to": "L RCC Basketball Court",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC Tyrant Boss Arena",
+        "to": "L RCC Blackthorn Station",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC Blackthorn Station",
+        "to": "L RCC Blackthorn Station Platform",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC Blackthorn Station Platform",
+        "to": "L RCC Area Before Plant 43 Boss",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC Area Before Plant 43 Boss",
+        "to": "L RCC Plant 43 Boss Arena",
+        "condition": {}
+    },
+    { 
+        "from": "L RCC Plant 43 Boss Arena",
+        "to": "L ARK Loading Dock",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Loading Dock",
+        "to": "L ARK Staff Room",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Staff Room",
+        "to": "L ARK Server Room",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Server Room",
+        "to": "L ARK Stockroom",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Stockroom",
+        "to": "L ARK Guest Lounge",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Guest Lounge",
+        "to": "L ARK HUNK Boss Arena",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK HUNK Boss Arena",
+        "to": "G ARK Dump Control Room",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Dump Control Room",
+        "to": "G ARK Dump Control Room Stairwell",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Dump Control Room",
+        "to": "G ARK Clean Room",
+        "condition": {
+		"items":["Magnetic Key"]
+	}
+    },
+    { 
+        "from": "G ARK Dump Control Room Stairwell",
+        "to": "G ARK Lab Entrance",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Lab Entrance",
+        "to": "G ARK Lobby",
+        "condition": {
+		"items":["Magnetic Key"]
+	}
+    },
+    { 
+        "from": "G ARK Lab Entrance",
+        "to": "G ARK Sterilization Chamber",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Sterilization Chamber",
+        "to": "G ARK Bioweapon Repository 02",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Bioweapon Repository 02",
+        "to": "G ARK Chemical Storage",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Chemical Storage",
+        "to": "G ARK Dump Control Room",
+        "condition": {
+		"items":["Override Key (Dump Control Room)"]
+	}
+    },
+    { 
+        "from": "G ARK Bioweapon Repository 02",
+        "to": "G ARK Clean Room",
+        "condition": {
+		"items":["Magnetic Key"]
+	}
+    },
+    { 
+        "from": "G ARK Lobby",
+        "to": "G ARK Monitor Control Room",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Lobby",
+        "to": "G ARK Anteroom",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Lobby",
+        "to": "L ARK Back Room",
+        "condition": {
+		"items":["Animus Orb", "Noblesse Orb"]
+	}
+    },
+    { 
+        "from": "G ARK Anteroom",
+        "to": "G ARK Bioweapon Repository 05",
+        "condition": {}
+    },
+    { 
+        "from": "G ARK Bioweapon Repository 05",
+        "to": "G ARK Operations Room",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Back Room",
+        "to": "L ARK Room Outside B4 Staff Room",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Room Outside B4 Staff Room",
+        "to": "L ARK B4 Staff Room",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Room Outside B4 Staff Room",
+        "to": "L ARK Bioweapon Repository 11",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Bioweapon Repository 11",
+        "to": "L ARK Bioweapon Repository 12",
+        "condition": {}
+    },
+    { 
+        "from": "L ARK Bioweapon Repository 12",
+        "to": "L ARK Final Boss Arena",
+        "condition": {
+		    "items":["Override Key (Bioweapon Repository 11)"]
+	    }
+    }
+]

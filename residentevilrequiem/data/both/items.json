@@ -1,0 +1,774 @@
+[
+  {
+    "type": "Key",
+    "name": "Room 201 Key",
+    "code": "it60_00_089",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Wirecutters",
+    "code": "it60_00_076",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Fire Escape Key",
+    "code": "it60_00_080",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Cherub Key",
+    "code": "it60_00_013",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Fuse",
+    "code": "it60_00_040",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "West Wing Key Card",
+    "code": "it60_00_045",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Pantry Key",
+    "code": "it60_00_069",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Red Jewel",
+    "code": "it60_00_077",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Moon Quartz",
+    "code": "it60_00_049",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "East Wing Key Card",
+    "code": "it60_00_046",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "ID Wristband Level 1",
+    "code": "it60_00_055",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Wrench",
+    "code": "it60_00_074",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Square Socket Wrench",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Forklift Key",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Gas Can",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Gas Can with Fuel",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Mechanic Jack",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Sun Quartz",
+    "code": "it60_00_048",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "ID Wristband Level 2",
+    "code": "it60_00_068",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "ID Wristband Level 3",
+    "code": "it60_00_075",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Joint Plug",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Star Quartz",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Double Helix Model",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key",
+    "name": "Helicopter Key",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Cedarbrook Apartments Key",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Repair Kit",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Distributor",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Valve Handwheel",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Relay",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Broken Signal Receiver",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "BSAA Container Key",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Battery",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Rusty Crank",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Override Key (Dump Control Room)",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Magnetic Key",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Animus Orb",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Noblesse Orb",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Key", 
+    "name": "Override Key (Bioweapon Repository 11)",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+
+  {
+    "type": "Gating",
+    "name": "Lighter",
+    "code": "it99_05_000",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Antique Coin",
+    "code": "it99_50_005",
+    "count": 23,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Screwdriver",
+    "code": "it60_00_039",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Pencil",
+    "code": "it60_00_004",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Lockpick",
+    "code": "it99_50_006",
+    "count": 5,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Corrosive Acid",
+    "code": "it60_00_063",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Disposal Tank",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Leatherbound Notebook",
+    "code": "it60_00_122",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Artificial Heart",
+    "code": "it60_00_051",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Artificial Lungs",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating",
+    "name": "Crank Lever",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  {
+    "type": "Gating", 
+    "name": "Locker Key",
+    "code": "",
+    "count": 1,
+    "progression": 1
+  },
+  
+  {
+    "type": "Recovery",
+    "name": "Green Herb",
+    "code": "it00_00_000",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Recovery",
+    "name": "Med Injector",
+    "code": "it00_01_000",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Recovery",
+    "name": "Mixed Herb G+G",
+    "code": "it00_00_100",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Recovery",
+    "name": "Mixed Herb G+G+G",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+
+  {
+    "type": "Crafting",
+    "name": "Blood Collector",
+    "code": "it99_06_000",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Blood Specimen Denatured",
+    "code": "it60_00_064",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Blood Specimen Converged",
+    "code": "it60_00_065",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Blood Specimen Reversible",
+    "code": "it60_00_067",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Scrap",
+    "code": "it50_00_002",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Rare Metal",
+    "code": "it50_00_006",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Transfusion Bag",
+    "code": "it99_06_004",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Empty Injector",
+    "code": "it50_00_018",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Gunpowder Small",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Crafting",
+    "name": "Gunpowder Large",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+
+  {
+    "type": "Weapon",
+    "name": "Requiem",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "12.7x55mm Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "B934",
+    "code": "it10_00_003",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Handgun Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "S&S M232",
+    "code": "it10_00_001",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Handgun Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "Freya's Needle",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Handgun Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "IMP Matilda",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Handgun Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "Silencer 9",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Handgun Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "W-870 Police",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Shotgun Shells"
+  },
+  {
+    "type": "Weapon",
+    "name": "Marksman 1A",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Rifle Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "Classic 70",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Rifle Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "990 TAC",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Shotgun Shells"
+  },
+  {
+    "type": "Weapon",
+    "name": "Alligator Snapper",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Handgun Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "Stiri REVO3 A1",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Weapon",
+    "name": "RPG-7",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Weapon",
+    "name": "Redemption",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "12.7x55mm Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "Ghost Grudge",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo":"12.7x55mm Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "Clatter Carbine",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo": "Machine Gun Ammo"
+  },
+  {
+    "type": "Weapon",
+    "name": "MSBG 500",
+    "code": "",
+    "count": 1,
+    "progression": 0,
+    "ammo":"Shotgun Shells"
+  },
+
+  {
+    "type": "Subweapon",
+    "name": "Hemolytic Injector",
+    "code": "it99_50_001",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Empty Bottle",
+    "code": "it20_00_003",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Molotov Cocktail",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Bottle of Acid",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Makeshift Knife",
+    "code": "it10_20_003",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Hunting Knife",
+    "code": "it10_20_005",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Hatchet",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Mortal Edge",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Hand Grenade",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Subweapon",
+    "name": "Stacked Hand Grenade",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+
+  {
+    "type": "Ammo",
+    "name": "Handgun Ammo",
+    "code": "it40_00_000",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Ammo",
+    "name": "12.7x55mm Ammo",
+    "code": "it40_02_000",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Ammo",
+    "name": "Shotgun Shells",
+    "code": "it40_01_000",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Ammo",
+    "name": "Machine Gun Ammo",
+    "code": "it40_03_000",
+    "count": 1,
+    "progression": 0
+ },
+ {
+    "type": "Ammo",
+    "name": "Rifle Ammo",
+    "code": "it40_05_000",
+    "count": 1,
+    "progression": 0
+  },
+
+  {
+    "type": "Armor",
+    "name": "Body Armor LV I",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Armor",
+    "name": "Body Armor LV II",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Armor",
+    "name": "Body Armor LV III",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+
+  {
+    "type": "Upgrade",
+    "name": "Hip Pouch",
+    "code": "it99_01_000",
+    "count": 4,
+    "progression": 0
+  },
+  {
+    "type": "Upgrade",
+    "name": "Stabilizer",
+    "code": "it99_02_004",
+    "count": 2,
+    "progression": 0
+  },
+  {
+    "type": "Upgrade",
+    "name": "Steroids",
+    "code": "it99_02_002",
+    "count": 2,
+    "progression": 0
+  },
+  {
+    "type": "Upgrade",
+    "name": "Override Manual",
+    "code": "it99_50_011",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Upgrade",
+    "name": "Tracking Module",
+    "code": "it99_50_008",
+    "count": 1,
+    "progression": 0
+  },
+
+  {
+    "type": "Filler",
+    "name": "Severed Hand",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+  {
+    "type": "Filler",
+    "name": "Hourglass",
+    "code": "",
+    "count": 1,
+    "progression": 0
+  },
+
+  {
+    "id": null,
+    "name": "Victory",
+    "progression": 1
+  }
+]
